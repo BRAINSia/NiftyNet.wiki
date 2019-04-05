@@ -1,13 +1,4 @@
 # External-Libraries
- 
-|  Library  | Usage | docs |  
-| ----  | --- | -- |  
-| a | d |  
-
-
-
-NiftyNet uses [blinker](https://pythonhosted.org/blinker/) for global object to object signaling/broadcasting.   
-
 
 | Library | Usage |  Docs |
 |  :---:  | :---: | :---: |
