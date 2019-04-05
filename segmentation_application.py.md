@@ -5,4 +5,4 @@
 ### What do I know?
 
  * Segmentation Application inherits from BaseApplication
- *  
+ **
