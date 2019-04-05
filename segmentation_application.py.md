@@ -1,5 +1,3 @@
-[Home](Home)
-
 ## Segmentation Application Class
 
 ### What do I know?
