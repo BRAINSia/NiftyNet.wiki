@@ -20,10 +20,16 @@
         | output_decoder | None | interpret network output | 
         | gradients_collector | None | interpret network output | 
 
-      * BaseApplication requires the following functions to be implemented
+        * BaseApplication requires the following functions to be implemented
 
             * initialize_dataset_loader
             * initialize_sampler
             * initialise_network
             * connect_data_and_network
             * interpret_output
+        
+        * SegmentationApplication also adds its own instance variables
+
+        | Instance Variable | Default Value | Perceived Purpose|
+        |-------------------|---------------|------------------|
+        |action| Set by parameter | 
