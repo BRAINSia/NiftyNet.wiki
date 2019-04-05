@@ -1,5 +1,3 @@
-# External-Libraries
-
 | Library | Usage |  Docs |
 |  :---:  | :---: | :---: |
 | Blinker | global object to object signaling & broadcasting |  [docs](https://pythonhosted.org/blinker/) |
