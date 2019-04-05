@@ -32,4 +32,4 @@
 
         | Instance Variable | Default Value | Perceived Purpose|
         |-------------------|---------------|------------------|
-        |action| Set by parameter | 
+        | net_param | Set by parameter | 
