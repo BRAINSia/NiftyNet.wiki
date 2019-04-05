@@ -9,6 +9,6 @@
            * _action - by default set to TRAIN
            * is_validation - do not know the purpose of this variable yet
 
-           Instance Variable | Default Value | Purpose
-           -------------------------------------------
-           REQUIRED_CONFIG_SECTION | None | defines name of customized configuration file section
+Instance Variable | Default Value | Purpose
+-------------------------------------------
+REQUIRED_CONFIG_SECTION | None | defines name of customized configuration file section
