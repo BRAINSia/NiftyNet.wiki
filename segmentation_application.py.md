@@ -4,4 +4,4 @@
 
  * Segmentation Application inherits from BaseApplication
       * BaseApplication has instance variables
-             * REQUIRED_CONFIG_SECTION
+            * REQUIRED_CONFIG_SECTION
