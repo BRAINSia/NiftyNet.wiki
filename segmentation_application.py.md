@@ -11,9 +11,9 @@
         | REQUIRED_CONFIG_SECTION | None | defines name of customized configuration file section |
         | SUPPORTED_PHASES | {TRAIN, INFER, EVAL} | Suggests the types of things we can run on our data |
         | _action | TRAIN | The current action of the network (either train, inference, or evaluation)|
-        | is_validation| None | TF placeholders for switching network on the fly? |
-        | readers | None | input of the network | 
-        | sampler | None | input of the network | 
+        | is_validation| None | Allows switching between validation and training (which are mutually exclusive) |
+        | readers | None | Defines how to read data| 
+        | sampler | None | Uses readers as input to generate sequences of ImageWindow that will be fed into the networks | 
         | net | None | training the network | 
         | optimiser | None | training the network | 
         | gradient_op | None | interpret network output | 
