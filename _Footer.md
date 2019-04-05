@@ -1,1 +1,1 @@
-| [Home](https://github.com/BRAINSia/NiftyNet/wiki) | [Docs](https://github.com/BRAINSia/NiftyNet/wiki/docs) |
+| [Home](/BRAINSia/NiftyNet/wiki) | [Docs](/BRAINSia/NiftyNet/wiki/docs) |
