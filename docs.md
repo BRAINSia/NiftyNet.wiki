@@ -5,8 +5,8 @@ This documentation serves to try and answer the following questions:
 * (add more as we go...)
 
 ## Design Patterns
-[Factories](https://github.com/BRAINSia/NiftyNet/wiki/The-Factory-Design-Pattern)
-
+[Factories](/BRAINSia/NiftyNet/wiki/The-Factory-Design-Pattern)      
+[External Libraries](/BRAINSia/NiftyNet/wiki/External-Libraries)     
 
 ## Adding a New Application
 [we'll figure this out eventually]()
