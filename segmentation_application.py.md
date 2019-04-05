@@ -23,7 +23,11 @@
       * BaseApplication requires the following functions to be implemented
 
             * initialize_dataset_loader
+
             * initialize_sampler
+
             * initialise_network
+
             * connect_data_and_network
+
             * interpret_output
