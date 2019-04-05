@@ -5,7 +5,7 @@ This documentation serves to try and answer the following questions:
 * (add more as we go...)
 
 ## Design Patterns
-[Application Factory]()
+[Factories](https://github.com/BRAINSia/NiftyNet/wiki/The-Factory-Design-Pattern)
 
 
 ## Adding a New Application
