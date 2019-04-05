@@ -10,7 +10,7 @@
         |-------------------|---------------|------------------|
         | REQUIRED_CONFIG_SECTION | None | defines name of customized configuration file section |
         | SUPPORTED_PHASES | {TRAIN, INFER, EVAL} | Suggests the types of things we can run on our data |
-        | _action | TRAIN | The current action of the network (either train, inference, or evaluation |
+        | _action | TRAIN | The current action of the network (either train, inference, or evaluation)|
         | is_validation| None | TF placeholders for switching network on the fly? |
         | readers | None | input of the network | 
         | sampler | None | input of the network | 
