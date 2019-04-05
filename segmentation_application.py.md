@@ -4,8 +4,6 @@
 
  * Segmentation Application inherits from BaseApplication
       * BaseApplication has instance variables
-
-
         | Instance Variable | Default Value | Perceived Purpose|
         |-------------------|---------------|------------------|
         | REQUIRED_CONFIG_SECTION | None | defines name of customized configuration file section |
@@ -19,3 +17,9 @@
         | gradient_op | None | interpret network output | 
         | output_decoder | None | interpret network output | 
         | gradients_collector | None | interpret network output | 
+      * BaseApplication requires the following functions to be implemented
+            * initialize_dataset_loader
+            * initialize_sampler
+            * initialise_network
+            * connect_data_and_network
+            * interpret_output
