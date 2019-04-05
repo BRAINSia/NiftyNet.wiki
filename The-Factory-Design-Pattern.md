@@ -16,3 +16,5 @@ class ModuleFactory(object):
         """
         return select_module(name, cls.type_str, cls.SUPPORTED)
 ```
+
+![uml diagram](./imgs/application_factory_uml.png)
