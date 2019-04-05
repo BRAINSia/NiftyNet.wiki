@@ -4,8 +4,4 @@
 
  * Segmentation Application inherits from BaseApplication
       * BaseApplication has instance variables
-               * REQUIRED_CONFIG_SECTION
-* Bullet list
-              * Nested bullet
-                  * Sub-nested bullet etc
-          * Bullet list item 2
+           * REQUIRED_CONFIG_SECTION
