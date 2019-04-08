@@ -32,4 +32,8 @@
 
         | Instance Variable | Default Value | Perceived Purpose|
         |-------------------|---------------|------------------|
-        | net_param | Set by parameter | 
+        | net_param | Set by parameter | Contains many parameters  for the model including preprocessing layers parameters, and initializing samplers|
+        | action_param | Set by parameter| Used in the initialization of aggregators and samplers.  Contains parameters for how the data is processed such as sample per volume, validation every n, etc.|
+        | data_param | None | Sets the window sizes of the sampler|
+        |segmentation_param | None | Sets the number of classes the data is to be segmented into|
+        |SUPPORTED_SAMPLING | 'uniform', 'weighted', 'resize', 'balanced' | Initializes and lists the different way data can be sampled|
