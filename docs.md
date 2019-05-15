@@ -7,6 +7,7 @@ This documentation serves to try and answer the following questions:
 ## Design Patterns
 [Factories](/BRAINSia/NiftyNet/wiki/The-Factory-Design-Pattern)      
 [External Libraries](/BRAINSia/NiftyNet/wiki/External-Libraries)     
+[segmentation_application.py](/BRAINSia/NiftyNet/wiki/segmentation_application.py)
 
 ## Adding a New Application
 [we'll figure this out eventually]()
